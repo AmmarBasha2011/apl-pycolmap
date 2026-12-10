@@ -3,7 +3,7 @@
  "package": "pycolmap",
  "version": "1.0.0",
  "title": "مكتبة pycolmap للغة APL",
- "description": "مكتبة pycolmap للغة APL. كلمات عربية للغة APL تلف حزمة pycolmap.",
+ "description": "إعادة بناء ثلاثي الأبعاد من الصور بأسماء عربية: الكاميرات والنقاط والبانوراما.",
  "entry": "pycolmap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
